@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Psicoterapia con Amalia</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #f5f2ed;
+  color: #2b2b2b;
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+}
+
+section {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+              url('https://images.unsplash.com/photo-1492724441997-5dc865305da7') center/cover no-repeat;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero h1 {
+  font-size: 56px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 20px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.btn {
+  margin-top: 30px;
+  display: inline-block;
+  background-color: #c4a484;
+  color: white;
+  padding: 14px 32px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+/* BLOQUES */
+.container {
+  max-width: 850px;
+  margin: auto;
+}
+
+.alt {
+  background: #ffffff;
+}
+
+/* GRID SERVICIOS */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.card {
+  max-width: 260px;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+/* BLOQUE FRASE */
+.quote {
+  font-size: 28px;
+  font-family: 'Playfair Display', serif;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* CTA FINAL */
+.cta {
+  background: #c4a484;
+  color: white;
+}
+
+.cta p {
+  max-width: 500px;
+  margin: 20px auto;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Psicoterapia con Amalia</h1>
+  <p>
+    Un espacio donde parar, entenderte y empezar a sentirte mejor.
+  </p>
+  <a href="#contacto" class="btn">Reservar sesión</a>
+</section>
+
+<!-- PROBLEMA -->
+<section>
+  <div class="container">
+    <h2>Puede que te sientas así</h2>
+    <p>
+      Ansiedad constante, pensamientos que no paran, inseguridad o
+      sensación de estar perdido/a. A veces cuesta pedir ayuda,
+      pero no tienes que hacerlo solo/a.
+    </p>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="alt">
+  <div class="container">
+    <h2>¿En qué puedo ayudarte?</h2>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Ansiedad</h3>
+        <p>Aprende a calmar tu mente y recuperar el control.</p>
+      </div>
+
+      <div class="card">
+        <h3>Autoestima</h3>
+        <p>Reconecta contigo y mejora cómo te hablas.</p>
+      </div>
+
+      <div class="card">
+        <h3>Relaciones</h3>
+        <p>Construye vínculos más sanos y seguros.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FRASE EMOCIONAL -->
+<section>
+  <p class="quote">
+    No tienes que poder con todo.
+  </p>
+</section>
+
+<!-- SOBRE MI -->
+<section class="alt">
+  <div class="container">
+    <h2>Sobre mí</h2>
+    <p>
+      Soy psicóloga y acompaño a personas en procesos de cambio
+      y crecimiento personal. Mi enfoque es cercano, humano
+      y adaptado a ti.
+    </p>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta" id="contacto">
+  <h2>Empieza tu proceso</h2>
+  <p>
+    Dar el primer paso puede ser difícil, pero también es el más importante.
+  </p>
+  <a href="#" class="btn">Contactar</a>
+</section>
+
+</body>
+</html>
